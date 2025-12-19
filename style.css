@@ -1,0 +1,59 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif;
+}
+body{
+    background-color: black;
+}
+.app{
+    background-color: white;
+    width: 90%;
+    max-width: 600px ;
+    margin: 100px auto 0;
+    border-radius: 10px;
+    padding: 30px;
+}
+.app h1{
+    font-size: 25px;
+    color: blue;
+    font-weight: 600;
+    padding-bottom: 20px;
+    border-bottom: 1px solid black;
+    text-align: center;
+}
+.quiz {
+    padding:20px ;
+}
+.quiz h2{
+    font-size: 18px;
+    font-weight: 600;
+    color: blueviolet;
+}
+.btn{
+    background-color: rgb(242, 245, 245);
+    color: rgb(3, 3, 3);
+    font-weight: 500;
+    width: 100%;
+    margin: 10px 0;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 4px;
+
+}
+.btn:hover{
+    color: white;
+    background-color: black;
+    
+}
+.next{
+    background-color: black;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    display: none;
+    margin: 20 auto 0;
+    padding: 10px;
+    border: 0px;
+}
